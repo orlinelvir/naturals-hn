@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naturals HN | Salud y Bienestar Integral</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Naturals HN</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#suplementos">Suplementos</a></li>
+                <li><a href="#terapias">Terapias</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>Bienestar Natural a tu Alcance</h1>
+            <p>Especialistas en medicina alternativa, suplementación y terapias de recuperación.</p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn-primary">Agendar Cita</a>
+                <a href="https://wa.me/50499255867" target="_blank" class="btn-whatsapp">Escríbenos al WhatsApp</a>
+            </div>
+        </section>
+
+        <section id="suplementos" class="seccion">
+            <h2>Nuestros Suplementos</h2>
+            <div class="grid-servicios">
+                <div class="card">
+                    <h3>Puritan's Pride</h3>
+                    <p>Vitaminas y minerales de calidad garantizada para fortalecer tu sistema inmune.</p>
+                </div>
+                <div class="card">
+                    <h3>Sunshine Naturals</h3>
+                    <p>Fórmulas naturales especializadas para el cuidado integral de tu cuerpo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="terapias" class="seccion bg-claro">
+            <h2>Clínica y Terapias</h2>
+            <div class="grid-servicios">
+                <div class="card">
+                    <h3>Cóctel de Vitaminas IV & Sueroterapia</h3>
+                    <p>Hidratación profunda y absorción directa de nutrientes para máxima energía.</p>
+                </div>
+                <div class="card">
+                    <h3>Detox Iónico & Drenaje Linfático</h3>
+                    <p>Elimina toxinas de tu cuerpo y mejora tu circulación de forma natural.</p>
+                </div>
+                <div class="card">
+                    <h3>Acupuntura & Quiropraxia</h3>
+                    <p>Alineación física y energética para aliviar el dolor crónico y el estrés.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion form-container">
+            <h2>Agenda tu Evaluación</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">📍 Calle Morelos, 1 cuadra del IHSS, Barrio Abajo, Tegucigalpa, Honduras</p>
+            
+            <form id="citaForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="modalidad">Modalidad de Atención</label>
+                    <select id="modalidad" required>
+                        <option value="clinica">En la Tienda</option>
+                        <option value="domicilio">A Domicilio</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="servicio">Servicio de Interés</label>
+                    <select id="servicio" required>
+                        <option value="examen">Examen Cuántico</option>
+                        <option value="masaje">Masaje Terapéutico</option>
+                        <option value="suero">Sueroterapia</option>
+                        <option value="quiro">Quiropraxia</option>
+                        <option value="otro">Información de Suplementos</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Solicitar Espacio</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Naturals HN. Horario: Lunes a Sábado.</p>
+        <p>📞 WhatsApp: +504 9925-5867 | ✉️ naturalshn@gmail.com</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

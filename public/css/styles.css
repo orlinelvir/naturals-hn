@@ -1,0 +1,183 @@
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Variables de Color: Verde y Blanco Naturals HN */
+:root {
+    --verde-principal: #008f39; /* Verde clásico y natural */
+    --verde-oscuro: #006828;
+    --blanco: #ffffff;
+    --gris-fondo: #f9f9f9;
+    --texto-oscuro: #333333;
+}
+
+body {
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+    background-color: var(--blanco);
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--verde-principal);
+    color: var(--blanco);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Botones */
+.btn-primary, .btn-whatsapp {
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    margin: 0.5rem;
+}
+
+.btn-primary {
+    background-color: var(--verde-principal);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: var(--verde-oscuro);
+}
+
+.btn-whatsapp {
+    background-color: #25D366; /* Color oficial de WhatsApp */
+    color: var(--blanco);
+}
+
+.btn-block {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Secciones Generales */
+.seccion {
+    padding: 4rem 5%;
+}
+
+.bg-claro {
+    background-color: var(--gris-fondo);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--verde-principal);
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--gris-fondo);
+    padding: 0 5%;
+    border-bottom: 4px solid var(--verde-principal);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--verde-principal);
+    margin-bottom: 1rem;
+}
+
+/* Grid de Servicios */
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 1px solid #eaeaea;
+    border-top: 4px solid var(--verde-principal);
+}
+
+/* Formulario */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--verde-principal);
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--verde-principal);
+    color: var(--blanco);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
